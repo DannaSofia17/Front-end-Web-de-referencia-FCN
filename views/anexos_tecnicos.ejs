@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Registro Anexos Técnicos</title>
+  <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .form-label {
+      font-weight: bold;
+      background-color: #0c4a6e;
+      color: white;
+      padding: 5px 10px;
+      border-radius: 5px;
+      display: inline-block;
+    }
+    .form-section {
+      border: 1px solid #ddd;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 10px;
+    }
+    .form-title {
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+      color: #0c4a6e;
+    }
+  </style>
+</head>
+<body class="container my-5">
+    <%- include('partials/header') %>
+
+  <h2 class="form-title">Registro Anexos Técnicos</h2>
+
+  <!-- Funcionario -->
+  <div class="form-section">
+    <div class="form-group">
+      <label class="form-label">Funcionario</label>
+      <input type="text" class="form-control" placeholder="Ingrese paciente a buscar">
+    </div>
+  </div>
+
+  <!-- Búsqueda Paciente -->
+  <div class="form-section">
+    <h5>Búsqueda paciente</h5>
+    <div class="form-row align-items-end">
+      <div class="form-group col-md-4">
+        <label class="form-label">Búsqueda por</label>
+        <select class="form-control">
+          <option>Seleccione una opción</option>
+        </select>
+      </div>
+      <div class="form-group col-md-5">
+        
+        <input type="text" class="form-control" placeholder="Ingrese paciente a buscar">
+      </div>
+      <div class="form-group col-md-3">
+        <button class="btn btn-primary btn-block">Buscar Paciente</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Información del Paciente -->
+  <div class="form-section">
+    <h5>Información del Paciente</h5>
+    <div class="form-row">
+      <div class="form-group col-md-6">
+        <label class="form-label">Identificación paciente</label>
+        <input type="text" class="form-control">
+      </div>
+      <div class="form-group col-md-6">
+        <label class="form-label">Tipo Identificación</label>
+        <select class="form-control">
+          <option>Seleccione una opción</option>
+        </select>
+      </div>
+      <div class="form-group col-md-6">
+        <label class="form-label">Primer nombre</label>
+        <input type="text" class="form-control">
+      </div>
+      <div class="form-group col-md-6">
+        <label class="form-label">Segundo Nombre</label>
+        <input type="text" class="form-control">
+      </div>
+      <div class="form-group col-md-6">
+        <label class="form-label">Primer apellido</label>
+        <input type="text" class="form-control">
+      </div>
+      <div class="form-group col-md-6">
+        <label class="form-label">Segundo apellido</label>
+        <input type="text" class="form-control">
+      </div>
+      <div class="form-group col-md-4">
+        <label class="form-label">Fecha nacimiento</label>
+        <input type="date" class="form-control">
+      </div>
+      <div class="form-group col-md-4">
+        <label class="form-label">Género</label>
+        <select class="form-control">
+          <option>Seleccione una opción</option>
+        </select>
+      </div>
+      <div class="form-group col-md-4">
+        <label class="form-label">Departamento</label>
+        <select class="form-control">
+          <option>Seleccione una opción</option>
+        </select>
+      </div>
+      <div class="form-group col-md-6">
+        <label class="form-label">Municipio</label>
+        <input type="text" class="form-control">
+      </div>
+    </div>
+  </div>
+
+  <!-- Información de la Solicitud -->
+  <div class="form-section">
+    <h5>Información Solicitud</h5>
+    <textarea class="form-control" rows="3"></textarea>
+  </div>
+
+  <!-- Adjuntar Archivos -->
+  <div class="form-section">
+    <h5>Adjuntar archivos</h5>
+    <div class="form-group">
+      <label class="form-label">Adjuntar un archivo</label>
+      <input type="file" class="form-control-file">
+    </div>
+    <div class="form-group">
+      <label class="form-label">Descripción del Anexo</label>
+      <input type="text" class="form-control" placeholder="Ingrese la descripción del anexo">
+    </div>
+  </div>
+
+  <!-- Botones -->
+  <div class="form-group text-right">
+    <button class="btn btn-success">Guardar</button>
+    <button class="btn btn-secondary">Cancelar</button>
+  </div>
+
+</body>
+</html>

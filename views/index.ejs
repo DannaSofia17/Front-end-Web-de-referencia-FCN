@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- BOXICONS -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/login.css">
+
+    <title>Ingreso a Referencia</title>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <img src="./img/logo.png" alt="" srcset="">
+            </div>
+            <div class="header-text">
+                <h1>Fundación Clínica del Norte</h1>
+                <p>Web de Referencia</p>
+            </div>
+        </div>
+    </header>
+
+    <div class="wrapper">
+        <div class="form-header">
+            <div class="titles">
+                <div class="title-login">Iniciar sesión</div>
+                <div class="title-register">Registrarse</div>
+            </div>
+        </div>
+
+        <!-- LOGIN FORM -->
+        <form class="login-form active" id="loginForm" autocomplete="off">
+            <div class="input-box">
+                <input type="number" class="input-field" id="log-email" required>
+                <label for="log-email" class="label">NIT</label>
+                <i class="fa-solid fa-hospital icon"></i>
+            </div>
+
+            <div class="input-box">
+                <input type="password" class="input-field" id="log-pass" required>
+                <label for="log-pass" class="label">Contraseña</label>
+                <i class='bx bx-lock-alt icon' ></i>
+            </div>
+
+            <div class="form-cols">
+                <div class="col-1"></div>
+                <div class="col-2">
+                    <a href="#">Olvidaste tu contraseña?</a>
+                </div>
+            </div>
+
+            <div class="input-box">
+                <button type="submit" class="btn-submit" id="SignInBtn">Ingresar<i class='bx bx-log-in' ></i></button>
+            </div>
+            <div class="switch-form">
+                <span>No estás registrado? <a href="#" onclick="registerFunction()">Registrate</a></span>
+            </div>
+        </form>
+
+        <!-- REGISTER FORM -->
+        <form class="register-form" id="registerForm">
+            <div class="input-box">
+                <input type="number" class="input-field" id="reg-nit" required>
+                <label for="reg-nit" class="label">NIT</label>
+                <span class="material-symbols-outlined icon">medical_information</span>
+            </div>
+
+            <div class="input-box">
+                <input type="text" class="input-field" id="reg-razon-social" required>
+                <label for="reg-razon-social" class="label">Razon Social</label>
+                <span class="material-symbols-outlined icon">domain</span>            
+            </div>
+
+            <div class="input-box">
+                <input type="text" class="input-field" id="reg-responsable" required>
+                <label for="reg-responsable" class="label">Nombre del responsable de área</label>
+                <span class="material-symbols-outlined icon">assignment_ind</span>
+            </div>
+
+            <div class="input-box">
+                <input type="email" class="input-field" id="reg-email" required>
+                <label for="reg-email" class="label">Correo</label>
+                <i class='bx bx-envelope icon'></i>
+            </div>
+            
+            <div class="input-box">
+                <input type="password" class="input-field" id="reg-pass" required>
+                <label for="reg-pass" class="label">Contraseña</label>
+                <i class='bx bx-lock-alt icon' ></i>
+            </div>
+
+            <div class="input-box">
+                <input type="password" class="input-field" id="reg-pass1" required>
+                <label for="reg-pass1" class="label">Confirmar Contraseña</label>
+                <i class='bx bx-lock-alt icon' ></i>
+            </div>
+            
+            <div class="input-box">
+                <button type="submit" class="btn-submit" id="SignUpBtn">Registrarse <i class='bx bx-user-plus' ></i></button>
+            </div>
+            <div class="switch-form">
+                <span>Ya tienes una cuenta? <a href="#" onclick="loginFunction()">Inicia sesión</a></span>
+            </div>
+        </form>
+    </div>
+
+    <script src="./js/login.js"></script>
+</body>
+</html>
